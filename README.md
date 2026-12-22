@@ -96,6 +96,12 @@ Playback depends on the TV's built-in codecs. There is no transcoding or AV1 sup
 
 Root access and system setting changes carry risks. Compatibility with other TVs and webOS versions is unverified.
 
+## For AI assistants
+
+Start with [llms.txt](llms.txt). It lists the key files and setup values.
+
+See also [TV Remote](https://github.com/liyakattonmoy/tv-air-remote), an iPhone remote for LG TVs.
+
 ## License
 
 MIT
